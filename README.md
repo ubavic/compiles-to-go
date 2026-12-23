@@ -7,7 +7,7 @@ Go’s simplicity, fast compilation, and mature ecosystem make it an appealing c
 + **Borgo** [Website](https://borgo-lang.github.io/) [GitHub](https://github.com/borgo-lang/borgo) - Rust like language *Unmaintained*
 + **Braid** [GitHub](https://github.com/joshsharp/braid) - A functional language with Reason-like syntax. *Unmaintained*
 + **Dingo** [Website](https://dingolang.com/) [GitHub](https://github.com/MadAppGang/dingo) - A meta-language for Go that adds Result types, error propagation (?), and pattern matching while maintaining 100% Go ecosystem compatibility
-+ **Faber** [Website](https://faberlang.dev/) [GitHub](https://github.com/faberlang/faber) - Experimental, statically typed language for coding agents and human authors. Go source is one of several compile targets (`faber emit -t go`).
++ **Faber** [Website](https://faberlang.org/) [GitHub](https://github.com/faberlang/faber) - Experimental, statically typed language for coding agents and human authors. Go source is one of several compile targets (`faber emit -t go`).
 + **GALA** [Website](https://gala.fyi/) [GitHub](https://github.com/martianoff/gala) - Go, the functional way: a Scala-inspired language with sealed types, exhaustive pattern matching, Option/Either/Try and immutability by default, with full Go module interop
 + **Gox** [Github](https://github.com/doors-dev/gox) - Go language extension that turns HTML templates into typed Go expressions
 + **GPP** [Website](https://gpp.telga.in) [GitHub](https://github.com/telgatech/gpp) - Go, reimagined. An expressive programming language built for developer productivity, with full access to Go's standard library and package ecosystem.
